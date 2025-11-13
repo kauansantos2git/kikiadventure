@@ -1,0 +1,19 @@
+* {
+    font-family: "Jersey 10", sans-serif;
+    font-style: normal;
+    text-align: center;
+}
+
+.button {
+    font-size: 24px;
+    color: black;
+    display: block;
+    margin: 0 auto;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.button:hover{
+    color: rgb(255, 183, 0);
+    transform: scale(1.2);
+}
